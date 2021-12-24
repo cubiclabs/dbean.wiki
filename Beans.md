@@ -1,0 +1,1 @@
+A bean is a representation of a database table.
