@@ -23,6 +23,8 @@ db = new db({
 });
 ```
 
+This can (and probably should) be used as a singleton within your application.
+
 ## What are schemas
 Schemas should be though of as aliases for datasources that you have available in your application.
 
